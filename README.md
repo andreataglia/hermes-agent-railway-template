@@ -51,7 +51,7 @@ Provider credentials, messaging channels, models, skills and profiles are set up
 The Dockerfile is pinned to this official image:
 
 ```text
-nousresearch/hermes-agent:v1.0.0@sha256:0e964bd756f03328d591d12e5457259fdc494f014defc800dfe36798f9d392a8
+nousresearch/hermes-agent:v1.0.2@sha256:08cb9e4a747055943ab6e7d9c3940c1a622cd032e7bf2f0c63cf9afcb080158a
 ```
 
 Keep both the tag and the digest: the tag makes the running release checkable at a glance, the digest makes builds reproducible.
